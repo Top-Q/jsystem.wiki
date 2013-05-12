@@ -8,6 +8,7 @@
 1. When switching projects, the user can now select the project root folder and JSystem will automatically find the classes folder.<br>
 1. Cli system object supports authentication of SSH sessions by keys. (Thanks for Liel Ran for the contribution).<br>
 1. Support for init/flush the reports from the tests JVM. <br>
+
 ### Notes
 1. JUnit reporter was added to the default reporters in the reporter.classes property.<br/>
 1. JSystem code was ported to GitHub<br/>
@@ -20,9 +21,11 @@
 1. Toggle debug mode (Thanks to Or Rubin for the contribution)<br/>
 1. Faster log zipping<br/>
 1. Better reporting for loops inside scenarios that are marked as test<br/>
+
 ### Bug Fixes
 1. Bug Fix 3525124: last 'scenario as test' in not shown in report in cli mode. As a blessed side effect the endRun event works now in command line mode.<br/>
 1. Bug Fix 3554724: 'mark as negative test' doesn't work in 'scenario as test'<br/>
+
 ### Notes
 1. The report server configuration details were moved to the JSystem properties dialog
 1. Few changes were made in the third party dependencies
@@ -31,11 +34,13 @@
 ## 5.7.01
 ### New Features
 1. Added JunitReporter. This reporter mimic the behavior of JUnit Ant report The result XML can be read from any CI (Jenkins/Hudson) systems. To use the reporter add it to the property reporter.classes. The XML will be created in the log folder.
+
 ### Bug Fixes
 1. Bug Fix 3459986: Reports are not created when running tests from IDE <br>
 2. Bug Fix 3459990: Test parameters are not shown when running from command line
 3. Bug Fix 3462942: Test documentation from the scenario tree doesn't support EOL
 4. Bug Fix 3482156: Sometimes test description is not refreshed in scenario tree.
+
 ### Notes
 1. Added support for Java 7
 2. Removed the Selenium libraries from the installation package
@@ -48,6 +53,7 @@
 1. Added support for AND,OR operators to the tests tree search box<br/>
 1. Test parameters are now shown as disabled in execution time.<br/>
 1. The modify file dialog was added to a condition on which the user tries to save scenario with name of an already existing scenario that is in read only state.<br/>
+
 ### Bug Fixes
 1. Bug Fix 3434092: Sub scenarios parameters are saved with no reason.
 
@@ -65,6 +71,7 @@
 1. Fixed the reporter.classes property to search for the real reporters in the system<br/>
 1. Changed the behaviour of ‘save as’ option. Scenario modifications will not be saved to the original scenario, only to the new scenario.<br/>
 1. runScenario.bat execution mode is supported again.<br/>
+
 ### Notes
 1. scenario.as.test.fail.teminate is now true by default<br/>
 1. Changed the default JSystem log format pattern from XML to simple string<br/>
@@ -74,8 +81,10 @@
 ## 5.6.65
 ### New Features
 1. Added integration with SCM.<br/>
+
 ### Bug Fixes
 1. Scenario handling performance improvement- Fixed 3177385<br/>
 2. Bypass the Swing bug that causes scenarios not to stop in some cases.<br/>
+
 ### Notes
 1. UIEventHandler/ValidationHandler interfaces were added to the systemTestCases classes.
