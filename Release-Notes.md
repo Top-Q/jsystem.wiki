@@ -1,28 +1,25 @@
-
 __JSystem Release Notes__
 6.0.00
 New Features
-
-
 1. Support for Maven projects!
-2. Groovy support. JSystem now supports writing tests and system objects in the Groovy language
-3. The ReportElement is now synchronized and there is a new service in ReporterHelper that helps to report element from specific originator. This is useful for concurrent reporting.
-4. New implementation for the publish event and a new interface for the publishers
-5. When switching projects, the user can now select the project root folder and JSystem will automatically find the classes folder.
-6. Cli system object supports authentication of SSH sessions by keys. (Thanks for Liel Ran for the contribution).
-7. Support for init/flush the reports from the tests JVM. 
+1. Groovy support. JSystem now supports writing tests and system objects in the Groovy language
+1. The ReportElement is now synchronized and there is a new service in ReporterHelper that helps to report element from specific originator. This is useful for concurrent reporting.
+1. New implementation for the publish event and a new interface for the publishers
+1. When switching projects, the user can now select the project root folder and JSystem will automatically find the classes folder.
+1. Cli system object supports authentication of SSH sessions by keys. (Thanks for Liel Ran for the contribution).
+1. Support for init/flush the reports from the tests JVM. 
 Notes
 1. JUnit reporter was added to the default reporters in the reporter.classes property.
-2. JSystem code was ported to GitHub
+1. JSystem code was ported to GitHub
 
 
 5.7.02
 New Features
 1. Support for scenario properties caching for faster scenario loading (experimental)
-2. Delete scenario feature (Thanks to Hadar Elbazz for the contribution)
-3. Toggle debug mode (Thanks to Or Rubin for the contribution)
-4. Faster log zipping
-5. Better reporting for loops inside scenarios that are marked as test
+1. Delete scenario feature (Thanks to Hadar Elbazz for the contribution)
+1. Toggle debug mode (Thanks to Or Rubin for the contribution)
+1. Faster log zipping
+1. Better reporting for loops inside scenarios that are marked as test
 Bug Fixes
 1. Bug Fix 3525124: last 'scenario as test' in not shown in report in cli mode. As a blessed side effect the endRun event works now in command line mode.
 2. Bug Fix 3554724: 'mark as negative test' doesn't work in 'scenario as test'
