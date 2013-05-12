@@ -15,7 +15,7 @@
 1. Fixed the case on which scenario s had a scenario s' that was marked as test and scenario s is included in scenario s'' then scenario s' was no longer marked as test.
 
 ### Notes
-1. **IMPORTANT:** The Maven repository server was changed in this version to maven.top-q.co.il
+1. **IMPORTANT:** The Maven repository server was changed in this version to [maven.top-q.co.il](http://maven.top-q.co.il)
 1. Minor changes in the reporting of the multiple scenario executor when XML file is not found</br>
 
 ## 6.0.00
