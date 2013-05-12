@@ -1,42 +1,42 @@
-__JSystem Release Notes__
-6.0.00
-New Features
+# JSystem Release Notes
+## 6.0.00
+### New Features
 1. Support for Maven projects!<br>
-1. Groovy support. JSystem now supports writing tests and system objects in the Groovy language
-1. The ReportElement is now synchronized and there is a new service in ReporterHelper that helps to report element from specific originator. This is useful for concurrent reporting.
-1. New implementation for the publish event and a new interface for the publishers
-1. When switching projects, the user can now select the project root folder and JSystem will automatically find the classes folder.
-1. Cli system object supports authentication of SSH sessions by keys. (Thanks for Liel Ran for the contribution).
-1. Support for init/flush the reports from the tests JVM. 
-Notes
-1. JUnit reporter was added to the default reporters in the reporter.classes property.
-1. JSystem code was ported to GitHub
+1. Groovy support. JSystem now supports writing tests and system objects in the Groovy language<br>
+1. The ReportElement is now synchronized and there is a new service in ReporterHelper that helps to report <br>element from specific originator. This is useful for concurrent reporting.<br>
+1. New implementation for the publish event and a new interface for the publishers<br>
+1. When switching projects, the user can now select the project root folder and JSystem will automatically find the classes folder.<br>
+1. Cli system object supports authentication of SSH sessions by keys. (Thanks for Liel Ran for the contribution).<br>
+1. Support for init/flush the reports from the tests JVM. <br>
+### Notes
+1. JUnit reporter was added to the default reporters in the reporter.classes property.<br/>
+1. JSystem code was ported to GitHub<br/>
 
 
-5.7.02<br>
-New Features<br>
+## 5.7.02
+### New Features
 1. Support for scenario properties caching for faster scenario loading (experimental)
 1. Delete scenario feature (Thanks to Hadar Elbazz for the contribution)
 1. Toggle debug mode (Thanks to Or Rubin for the contribution)
 1. Faster log zipping
 1. Better reporting for loops inside scenarios that are marked as test
-Bug Fixes
+### Bug Fixes
 1. Bug Fix 3525124: last 'scenario as test' in not shown in report in cli mode. As a blessed side effect the endRun event works now in command line mode.
 2. Bug Fix 3554724: 'mark as negative test' doesn't work in 'scenario as test'
-Notes
+### Notes
 1. The report server configuration details were moved to the JSystem properties dialog
 2. Few changes were made in the third party dependencies
 
 
-5.7.01
-New Features
+## 5.7.01
+### New Features
 1. Added JunitReporter. This reporter mimic the behavior of JUnit Ant report The result XML can be read from any CI (Jenkins/Hudson) systems. To use the reporter add it to the property reporter.classes. The XML will be created in the log folder.
-Bug Fixes
-1. Bug Fix 3459986: Reports are not created when running tests from IDE 
+### Bug Fixes
+1. Bug Fix 3459986: Reports are not created when running tests from IDE <br>
 2. Bug Fix 3459990: Test parameters are not shown when running from command line
 3. Bug Fix 3462942: Test documentation from the scenario tree doesn't support EOL
 4. Bug Fix 3482156: Sometimes test description is not refreshed in scenario tree.
-Notes
+### Notes
 1. Added support for Java 7
 2. Removed the Selenium libraries from the installation package
 
