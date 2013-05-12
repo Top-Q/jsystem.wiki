@@ -1,7 +1,7 @@
 __JSystem Release Notes__
 6.0.00
 New Features
-1. Support for Maven projects!
+1. Support for Maven projects!<br>
 1. Groovy support. JSystem now supports writing tests and system objects in the Groovy language
 1. The ReportElement is now synchronized and there is a new service in ReporterHelper that helps to report element from specific originator. This is useful for concurrent reporting.
 1. New implementation for the publish event and a new interface for the publishers
@@ -13,8 +13,8 @@ Notes
 1. JSystem code was ported to GitHub
 
 
-5.7.02
-New Features
+5.7.02<br>
+New Features<br>
 1. Support for scenario properties caching for faster scenario loading (experimental)
 1. Delete scenario feature (Thanks to Hadar Elbazz for the contribution)
 1. Toggle debug mode (Thanks to Or Rubin for the contribution)
