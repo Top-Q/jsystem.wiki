@@ -1,4 +1,9 @@
 # JSystem Release Notes
+## 6.0.02
+### Bug Fixes
+1. Issue #99 - For loop parameters are saved in the XML instead of the properties file
+2. Issue #98 - Reports are not correct when test method is no longer exist
+1. When creating test project from the archetype, The test project artifact is now excluded from the lib folder. This causes changes in the tests to be updated in the runner UI without rebuilding the project.
 
 ## 6.0.01
 ### New Features
