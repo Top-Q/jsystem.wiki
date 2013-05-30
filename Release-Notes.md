@@ -6,7 +6,7 @@
 1. When creating test project from the archetype, The test project artifact is now excluded from the lib folder. This causes changes in the tests to be updated in the runner UI without rebuilding the project.
 
 ### Notes
-1. Enhancement [#171](https://github.com/Top-Q/jsystem/issues/171) Removed the POI library from JSystem dependencies. The library is longer required because the feature that enables editing scenarios from Excel file is deprecated. This change will allow users to use advanced POI versions in their projects.
+1. Enhancement [#171](https://github.com/Top-Q/jsystem/issues/171) - Removed the POI library from JSystem dependencies. The library is longer required because the feature that enables editing scenarios from Excel file is deprecated. This change will allow users to use advanced POI versions in their projects.
 
 ## 6.0.01
 ### New Features
