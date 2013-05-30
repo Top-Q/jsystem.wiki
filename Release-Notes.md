@@ -3,7 +3,7 @@
 ### Bug Fixes
 1. Issue [#99](http://github.com/Top-Q/jsystem/issues/99) - For loop parameters are saved in the XML instead of the properties file
 1. Issue [#98](http://github.com/Top-Q/jsystem/issues/98) - Reports are not correct when test method is no longer exist
-1. Issue [Unnumbered](http://github.com/Top-Q/jsystem/commit/ce77eae0295702ba0dea64f7b3c2f122a304bb73) When creating test project from the archetype, The test project artifact is now excluded from the lib folder. This causes changes in the tests to be updated in the runner UI without rebuilding the project.
+1. Issue [#](http://github.com/Top-Q/jsystem/commit/ce77eae0295702ba0dea64f7b3c2f122a304bb73) When creating test project from the archetype, The test project artifact is now excluded from the lib folder. This causes changes in the tests to be updated in the runner UI without rebuilding the project.
 
 ### Notes
 1. Enhancement [#171](http://github.com/Top-Q/jsystem/issues/171) - Removed the POI library from JSystem dependencies. The library is longer required because the feature that enables editing scenarios from Excel file is deprecated. This change will allow users to use advanced POI versions in their projects.
