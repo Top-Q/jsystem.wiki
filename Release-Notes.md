@@ -1,17 +1,17 @@
 # JSystem Release Notes
 ## 6.0.02
 ### Bug Fixes
+1. Issue [#183](https://github.com/Top-Q/jsystem/issues/183) - 'Mark as Known Issue' is not working properly when executing from the command line
+1. Issue [#180](https://github.com/Top-Q/jsystem/issues/180) - Run properties doesn't work when running via JSystem Maven plugin not from the tests project folder.
+1. Issue [#169](https://github.com/Top-Q/jsystem/issues/169) - 'If' condition is not working when executing with JSystem Maven plugin
 1. Issue [#99](http://github.com/Top-Q/jsystem/issues/99) - For loop parameters are saved in the XML instead of the properties file
 1. Issue [#98](http://github.com/Top-Q/jsystem/issues/98) - Reports are not correct when test method is no longer exist
 1. Issue [#](http://github.com/Top-Q/jsystem/commit/ce77eae0295702ba0dea64f7b3c2f122a304bb73) - When creating test project from the archetype, The test project artifact is now excluded from the lib folder. This causes changes in the tests to be updated in the runner UI without rebuilding the project.
-1. Issue [#180](https://github.com/Top-Q/jsystem/issues/180) - Run properties doesn't work when running via JSystem Maven plugin not from the tests project folder.
-1. Issue [#169](https://github.com/Top-Q/jsystem/issues/169) - 'If' condition is not working when executing with JSystem Maven plugin
-1. Issue [#183](https://github.com/Top-Q/jsystem/issues/183) - 'Mark as Known Issue' is not working properly when executing from the command line
 
 ### Notes
-1. Enhancement [#171](http://github.com/Top-Q/jsystem/issues/171) - Removed the POI library from JSystem dependencies. The library is longer required because the feature that enables editing scenarios from Excel file is deprecated. This change will allow users to use advanced POI versions in their projects.
 1. Enhancement [#174](https://github.com/Top-Q/jsystem/issues/174) - Deploy JSystem runner as ZIP file in addition to the tar.gz file
 1. Enhancement [#173](https://github.com/Top-Q/jsystem/issues/173) - Add link from JSystem runner to the on-line documentation
+1. Enhancement [#171](http://github.com/Top-Q/jsystem/issues/171) - Removed the POI library from JSystem dependencies. The library is longer required because the feature that enables editing scenarios from Excel file is deprecated. This change will allow users to use advanced POI versions in their projects.
 
 
 ## 6.0.01
