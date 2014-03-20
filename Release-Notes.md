@@ -9,7 +9,7 @@
 1. Issue [#184](https://github.com/Top-Q/jsystem/issues/184) - The name of scenario that is marked as test does not appear correctly in the JUnitReporter (Thanks goes to Vincenzo Marrazzo from Sony-Ericsson for the contribution)
 
 ### New Features
-1. Enhancement [#106](https://github.com/Top-Q/jsystem/issues/106) - Data driven testing support. 
+1. Enhancement [#106](https://github.com/Top-Q/jsystem/issues/106) - Data driven support - Read a CSV file and execute a scenario the number of lines in the file. In each iteration parameters will be created with the titles as names  
 1. Enhancement [#187](https://github.com/Top-Q/jsystem/issues/187) - Add support to the Maven plugin for running multiple scenarios with various SUT's
 
 ### Notes
