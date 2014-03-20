@@ -1,4 +1,21 @@
 # JSystem Release Notes
+## 6.1.00
+### Bug Fixes
+1. Issue [#193](https://github.com/Top-Q/jsystem/issues/193) - When test class is missing, the runner should continue scenario execution with a correct message. 
+1. Issue [#192](https://github.com/Top-Q/jsystem/issues/192) - When test method is no longer exists, and executing the scenario from the command line, the method name doe's not appear
+1. Issue [#191](https://github.com/Top-Q/jsystem/issues/191) - When test method is no longer exist, the missing test should be considered as error and not as warning
+1. Issue [#189](https://github.com/Top-Q/jsystem/issues/189) - When adding a scenario that include scenario as test to another scenario, the scenario as a test is always mapped
+1. Issue [#167](https://github.com/Top-Q/jsystem/issues/167) - Parameter providers values are empty under Linux and Mac
+1. Issue [#184](https://github.com/Top-Q/jsystem/issues/184) - The name of scenario that is marked as test does not appear correctly in the JUnitReporter (Thanks goes to Vincenzo Marrazzo from Sony-Ericsson for the contribution)
+
+### New Features
+1. Enhancement [#106](https://github.com/Top-Q/jsystem/issues/106) - Data driven testing support. 
+1. Enhancement [#187](https://github.com/Top-Q/jsystem/issues/187) - Add support to the Maven plugin for running multiple scenarios with various SUT's
+
+### Notes
+1. IMPORTANT : Issue [#185](https://github.com/Top-Q/jsystem/issues/185) - JSystem is now complied with Java compliance level of 1.7. That means the Java 7 features can now be used in the automation projects, but JSystem can no longer run with JVM lower then 7. 
+
+
 ## 6.0.02
 ### Bug Fixes
 1. Issue [#183](https://github.com/Top-Q/jsystem/issues/183) - 'Mark as Known Issue' is not working properly when executing from the command line
