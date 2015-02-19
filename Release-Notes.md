@@ -15,15 +15,14 @@
 1. Issue [#77](https://github.com/Top-Q/jsystem/issues/77) - Meaningful name disappear from the scenario tree
 1. Issue [#142](https://github.com/Top-Q/jsystem/issues/142) - Add cancel button to the remote debugging dialog
 
-
-
 ### New Features
+1. Issue [#202](https://github.com/Top-Q/jsystem/issues/202) - Introducing a new HTML reporter!
 1. Issue [#228](https://github.com/Top-Q/jsystem/issues/228) - Make the maximum number of retries for graceful mode in the cli connection configurable
 1. Issue [#222](https://github.com/Top-Q/jsystem/issues/222) - Data driven mechanism should allow adding plugins
 
 ### Notes
-Issue [#202](https://github.com/Top-Q/jsystem/issues/202) - Introducing a new HTML reporter! 
-Issue [#166](https://github.com/Top-Q/jsystem/issues/166) - Upgrade package XML-APIS from 1.0.b2 (jsystemApp) to XML-APIS 1.4.01 for better integration with Webdriver
+1. Issue [#166](https://github.com/Top-Q/jsystem/issues/166) - Upgrade package XML-APIS from 1.0.b2 (jsystemApp) to XML-APIS 1.4.01 for better integration with Webdriver
+
 
 ## 6.1.00
 ### Bug Fixes
