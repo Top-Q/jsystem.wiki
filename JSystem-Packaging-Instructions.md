@@ -13,7 +13,7 @@ Execute the _clean install_ goals on the jsystem-parent folder
 
 __Important:__ Make sure that the version was updated in all the pom files by using a search method (Eclipse, Grep…). You would probably see that the archetypes were not updated correctly.
 
-_Important:_ Don’t forget to commit the changes!
+__Important:__ Don’t forget to commit the changes!
 
 ##Create Annotated Git Tag
 To create a tag for the version, open your operating system console or the Git Bash, cd to the JSystem folder and type the following command:
