@@ -1,6 +1,6 @@
 #JSystem Packaging Instructions
 ##Set version to release
-In Eclipse, Create a new Maven run configuration and set the goals to the following expression
+In Eclipse, Create a new Maven run configuration for the _jsystem-parent_ project and set the goals to the following expression
 
 ````
 versions:set versions:update-properties -DnewVersion=<new version>
@@ -11,7 +11,12 @@ For more information about versioning, see [Maven project versioning page](http:
 
 Execute the _clean install_ goals on the jsystem-parent folder 
 
-__Important:__ Make sure that the version was updated in all the pom files by using a search method (Eclipse, Grep…). You would probably see that the archetypes were not updated correctly.
+__Important:__ Make sure that the version was updated in all the pom files by using a search method (Eclipse, Grep…). You would probably see that the archetypes were not updated correctly. The pom files that are usually not updated are in projects:
+
+1. jsystem-archetypes
+1. jsystem-so-archetype
+1. jsystem-core-system-objects
+1. jsystem-core-projects
 
 __Important:__ Don’t forget to commit the changes!
 
@@ -82,3 +87,4 @@ Push the new version to the remote git repository
 ```
 
 ##Updating JSystem Site
+Login to the jsystem site and update the download page
