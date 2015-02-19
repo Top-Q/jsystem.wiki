@@ -1,4 +1,30 @@
 # JSystem Release Notes
+## 6.1.01
+### Bug Fixes
+1. Issue [#234](https://github.com/Top-Q/jsystem/issues/234) - Remote debugging in Java 8 is not supported
+1. Issue [#232](https://github.com/Top-Q/jsystem/issues/232) - When a parameter from type Enum is using a value that is no longer part of the Enum, the value becomes null without proper message
+1. Issue [#229](https://github.com/Top-Q/jsystem/issues/229) - Tests archetype generates a wrong package
+1. Issue [#226](https://github.com/Top-Q/jsystem/issues/226) - When 'DataDriven' and 'For Loops' building blocks are nested inside other building blocks containers, they are not executed
+1. Issue [#221](https://github.com/Top-Q/jsystem/issues/221) - When the test parameter name is changed, the value of the old parameter is kept in the scenario properties file
+1. Issue [#217](https://github.com/Top-Q/jsystem/issues/217) - When dropping a BB to the middle of a long scenario, the scenario tree will be scrolled to the top (Thanks for Guy Tal for contributing)
+1. Issue [#216](https://github.com/Top-Q/jsystem/issues/216) - When copying and pasting a large amount of building block, the order of the BBs is not kept (Thanks for Guy Tal for contributing)
+1. Issue [#214](https://github.com/Top-Q/jsystem/issues/214) - Parameters from type ObjectArrayParameterProvider can't be opened if they include a reference
+1. Issue [#209](https://github.com/Top-Q/jsystem/issues/209) - Loop (For each) in inner scenario is always set to default values
+1. Issue [#205](https://github.com/Top-Q/jsystem/issues/205) - Data driven is not working with a single line in the CSV file
+1. Issue [#162](https://github.com/Top-Q/jsystem/issues/162) - Debug checkbox is not working properly under Linux and Mac
+1. Issue [#77](https://github.com/Top-Q/jsystem/issues/77) - Meaningful name disappear from the scenario tree
+1. Issue [#142](https://github.com/Top-Q/jsystem/issues/142) - Add cancel button to the remote debugging dialog
+
+
+
+### New Features
+1. Issue [#228](https://github.com/Top-Q/jsystem/issues/228) - Make the maximum number of retries for graceful mode in the cli connection configurable
+1. Issue [#222](https://github.com/Top-Q/jsystem/issues/222) - Data driven mechanism should allow adding plugins
+
+### Notes
+Issue [#202](https://github.com/Top-Q/jsystem/issues/202) - Introducing a new HTML reporter! 
+Issue [#166](https://github.com/Top-Q/jsystem/issues/166) - Upgrade package XML-APIS from 1.0.b2 (jsystemApp) to XML-APIS 1.4.01 for better integration with Webdriver
+
 ## 6.1.00
 ### Bug Fixes
 1. Issue [#193](https://github.com/Top-Q/jsystem/issues/193) - When test class is missing, the runner should continue scenario execution with a correct message. 
