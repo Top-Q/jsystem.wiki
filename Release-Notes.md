@@ -16,7 +16,7 @@
 1. Issue [#142](https://github.com/Top-Q/jsystem/issues/142) - Add cancel button to the remote debugging dialog
 
 ### New Features
-1. Issue [#202](https://github.com/Top-Q/jsystem/issues/202) - Introducing a new HTML reporter!
+1. Issue [#202](https://github.com/Top-Q/jsystem/issues/202) - Introducing a new, advanced, modern HTML reporter! For instructions how to use it please refer to [this](http://jsystem.org/using-the-new-html-reporter-difido-in-jsystem-6-1-01/) blog.
 1. Issue [#228](https://github.com/Top-Q/jsystem/issues/228) - Make the maximum number of retries for graceful mode in the cli connection configurable
 1. Issue [#222](https://github.com/Top-Q/jsystem/issues/222) - Data driven mechanism should allow adding plugins
 
