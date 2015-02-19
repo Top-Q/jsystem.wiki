@@ -26,13 +26,13 @@ __Note:__ If other modules are dependant on this JSystem version (e.g. report se
 To push all the changes, including the new tag that we have just created, execute the following commands from the console:
 
 ```
->git push
->git push origin <new tag name>
+> git push
+> git push origin <new tag name>
 ```
 
 If you don’t have any other tags in your workspace you can push the master branch and the tag in one command:
 ```
->git push origin --tags
+> git push origin --tags
 ```
 
 
@@ -78,7 +78,7 @@ Make sure that the version was updated in all the poms and commit the changes.
 ##Push Changes to the Remote Repository
 Push the new version to the remote git repository
 ```
->git push
+> git push
 ```
 
 ##Updating JSystem Site
