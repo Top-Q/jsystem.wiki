@@ -19,4 +19,7 @@ First thing you will need to do is to create a branch. Name the branch issue# fo
 ~~~~~
 
 ### Building JSystem 
-To create you own version of JSystem, go to the 
+You will probably want to test your new awesome feature or bug fix, so you will need your own version of JSystem. To build one, follow the instructions in the [Building your own JSystem version](https://github.com/Top-Q/jsystem/wiki/Building-you-own-JSystem-version) page.
+
+### Sending pull request.
+When you are done, test you changes. And when you are done testing it, test it again. Push it back to your repository and send a pull request to JSystem and hopefully, you will see your changes in the coming JSystem version. 
