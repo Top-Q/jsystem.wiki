@@ -8,7 +8,15 @@ Almost every commit to JSystem is linked to an issue. So first, browse to the [J
 If you could't find it, follow this page and add a new issue.  
 
 ### Fork the project
-
+If you don't have permissions to push directly to the JSystem repository, the best way would be would be to fork the project and create your own repository. To fork, just go to the [JSystem repository](https://github.com/Top-Q/jsystem) and click on the **Fork** button. 
+Now you have your own project, so you can clone it to your local file system.
+ 
 ### Create Git branch
+First thing you will need to do is to create a branch. Name the branch issue# following the number of the issue to want to address. For example, if the issue is 202 create a branch with name issue#202
 
-### 
+~~~~~
+> git -b checkout issue#202
+~~~~~
+
+### Building JSystem 
+To create you own version of JSystem, go to the 
