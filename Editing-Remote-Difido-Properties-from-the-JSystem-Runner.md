@@ -31,3 +31,5 @@ Restart the runner for the changes to take affect.
 In the runner GUI you will now see a new tab under the name *Remote Difido Properties*. You can now edit each one of the properties. Click on the *Save* button when finished. 
 
 There is no need to init the reports after each change.
+
+Further information on the available properties can be found in the [[Remote Difido Properties Explained|Remote-Difido-Properties-Explained]] page.
