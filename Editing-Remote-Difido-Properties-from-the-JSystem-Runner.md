@@ -4,6 +4,9 @@ When using the Difido server for reporting executions that are done from the JSy
 
 From version 6.1.02, JSystem includes a special tab for editing the Difido properties. This tab is not included by default and you need to configure this option. 
 
+**NOTE:** Do not forget to first add the appropriate report classes to the JSystem property file. For more information, go to the [Difido Server Integration with JSystem](https://github.com/Top-Q/difido-reports/wiki/Difido-Server-Integration-with-JSystem) page.
+
+
 ## Adding the tab ##
 
 The configuration can be done from the JSystem GUI or by editing the *jsystem.properties* file.
