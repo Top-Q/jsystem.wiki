@@ -6,6 +6,8 @@ However, there are many options to integrate the systems and setting them can be
 
 In this page, I will try to shed some light on the subject. 
 
+**NOTE:** If you need more information on how to integrate JSystem with the Difido server, please refer to the  [Difido Server Integration with JSystem](https://github.com/Top-Q/difido-reports/wiki/Difido-Server-Integration-with-JSystem) page.
+
 ## Basic Configuration
 To integrate the two systems, one should configure the basic connection properties. Those property are really self-explanatory. We have the *host* and *port* properties. 
 
