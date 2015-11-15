@@ -77,6 +77,7 @@ versions:set versions:update-properties -DnewVersion=<new FORWARDED version>-SNA
 ````
 
 For example, if the last version was 6.0.00-rc-2 the forwarded version could be 6.0.00-rc-3 or 6.0.00.
+
 __Important:__ Not all versions are changed correctly. Search for the version strings manually in all the pom files and change them.
 
 Execute the clean install goals on the jsystem-parent folder 
