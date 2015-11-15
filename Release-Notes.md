@@ -1,4 +1,18 @@
 # JSystem Release Notes
+## 6.1.02
+### Bug Fixes
+1. Issue [#233](https://github.com/Top-Q/jsystem/issues/233) - Backward compatibility for flow control values that are stored in the XML file instead of the properties file
+1. Issue [#241](https://github.com/Top-Q/jsystem/issues/241) - 'For Condition' can not read values from references as list parameters
+1. Issue [#249](https://github.com/Top-Q/jsystem/issues/249) - The Difido common dependency is still a snapshot version
+1. Issue [#250](https://github.com/Top-Q/jsystem/issues/250) - At some cases, exception is thrown while trying to parse parameters from type Date
+1. Issue [#251](https://github.com/Top-Q/jsystem/issues/251) - Upgrading from Java 7 to Java 8 breaks the "If condition" building block
+
+### New Features
+1. Issue [#245](https://github.com/Top-Q/jsystem/issues/245) - Add support for the new abilities of the Difido report server
+1. Issue [#247](https://github.com/Top-Q/jsystem/issues/247) - Change the behaviour of the Difido remote reporter
+1. Issue [#248](https://github.com/Top-Q/jsystem/issues/248) - Add a new tab for configuring the Difido remote properties
+
+
 ## 6.1.01
 ### Bug Fixes
 1. Issue [#234](https://github.com/Top-Q/jsystem/issues/234) - Remote debugging in Java 8 is not supported
