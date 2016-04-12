@@ -93,5 +93,11 @@ Push the new version to the remote git repository
 > git push
 ```
 
+##Updating the release notes
+Go over all the issues that are linked to the release and add them to the release notes.
+
 ##Updating JSystem Site
 Login to the jsystem site and update the download page
+
+##Updating the GitHub release
+Create a new release in the GitHub site and upload the binaries
