@@ -1,4 +1,17 @@
 # JSystem Release Notes
+
+## 6.1.03
+### Bug Fixes
+1. Issue [#258](https://github.com/Top-Q/jsystem/issues/258) - Add configuration file for the Difido HTML report.
+1. Issue [#255](https://github.com/Top-Q/jsystem/issues/255) - Reference is not working when using with parameter from type string array
+1. Issue [#239](https://github.com/Top-Q/jsystem/issues/239) - ${param} throws “java.lang.NumberFormatException: For input string: "${}" in an int input fields of a BB
+
+### New Features
+The HTML report has new colors and it is also a lot easier now to change them to different colors
+
+### Notes
+This version works with the Difido server version 2.0.1
+
 ## 6.1.02
 ### Bug Fixes
 1. Issue [#233](https://github.com/Top-Q/jsystem/issues/233) - Backward compatibility for flow control values that are stored in the XML file instead of the properties file
