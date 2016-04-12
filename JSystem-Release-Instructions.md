@@ -1,7 +1,9 @@
 #JSystem Packaging Instructions
 ##Checking Resource Files
-In some cases, the line ending of some of the files may change in your local machine. This is especially important in the Linux bash scripts that may change to line ending from type LF to CRLF. One way to check it is by using some kind of an editor like notepad++ to check the lined endings. Another way is just to clone again the project (It is in the correct format in the Git repository).
+**Line endings** - In some cases, the line ending of some of the files may change in your local machine. This is especially important in the Linux bash scripts that may change to line ending from type LF to CRLF. One way to check it is by using some kind of an editor like notepad++ to check the lined endings. Another way is just to clone again the project (It is in the correct format in the Git repository).
 Take a look at the .gitattribute file to get a full list of the files that have to have the LF end of line. 
+
+**Sanpshot versions** - From obvious reasons, It is extremely important not to relaese JSystem with snapshot dependencies. Before starting the release process, go over the parent project and make sure that there are no dependencies that have a version with suffix SANPSHOT.
 
 ##Set version to release
 In Eclipse, Create a new Maven run configuration for the _jsystem-parent_ project and set the goals to the following expression
