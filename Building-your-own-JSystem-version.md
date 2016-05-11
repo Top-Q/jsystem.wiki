@@ -1,4 +1,4 @@
-# Building you own JSystem version
+# Building your own JSystem version
 
 Building your own version of JSystem is a very easy process.
 
