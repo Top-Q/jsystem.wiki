@@ -1,5 +1,19 @@
 # JSystem Release Notes
 
+## 6.1.04
+
+### Bug Fixes
+1. Issue [#266](https://github.com/Top-Q/jsystem/issues/266) - JSystem Maven Plugin is always adding the JUnitReporter to the reporter.classes property
+1. Issue [#268](https://github.com/Top-Q/jsystem/issues/268) - Unicode characters are not visible in the Difido server
+
+### New Features
+1. Issue [#265](https://github.com/Top-Q/jsystem/issues/265) - Make the Difido report the default reporter
+1. Issue [#267](https://github.com/Top-Q/jsystem/issues/267) - We should have a better message in case a wrong scenario is specified to the JSystem Maven Plugin 
+1. Issue [#260](https://github.com/Top-Q/jsystem/issues/260) - Scenario properties are not shown in the Difido report
+
+### Notes
+The Difido HTML report is now enabled by default.
+
 ## 6.1.03
 ### Bug Fixes
 1. Issue [#258](https://github.com/Top-Q/jsystem/issues/258) - Add configuration file for the Difido HTML report.
